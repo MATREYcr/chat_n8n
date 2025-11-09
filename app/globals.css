@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 10, 10, 10;
+  --background-end-rgb: 0, 0, 0;
+
+  /* Base colors - Dark theme */
+  --primary: 139 92 246;
+  --primary-foreground: 255 255 255;
+  --secondary: 30 30 35;
+  --secondary-foreground: 255 255 255;
+  --accent: 99 102 241;
+  --accent-foreground: 255 255 255;
+  --background: 0 0 0;
+  --foreground: 255 255 255;
+  
+  /* UI component colors */
+  --card: 18 18 20;
+  --card-foreground: 255 255 255;
+  --popover: 18 18 20;
+  --popover-foreground: 255 255 255;
+  --muted: 35 35 40;
+  --muted-foreground: 180 180 190;
+  --border: 40 40 45;
+  --input: 25 25 30;
+  --ring: 139 92 246;
+  --destructive: 239 68 68;
+  --destructive-foreground: 255 255 255;
+  
+  /* Border radius */
+  --radius: 0.75rem;
+}
+
+.dark {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 10, 10, 10;
+  --background-end-rgb: 0, 0, 0;
+  
+  /* Dark mode colors */
+  --primary: 139 92 246;
+  --primary-foreground: 255 255 255;
+  --secondary: 30 30 35;
+  --secondary-foreground: 255 255 255;
+  --accent: 99 102 241;
+  --accent-foreground: 255 255 255;
+  --background: 0 0 0;
+  --foreground: 255 255 255;
+  
+  /* Dark UI component colors */
+  --card: 18 18 20;
+  --card-foreground: 255 255 255;
+  --popover: 18 18 20;
+  --popover-foreground: 255 255 255;
+  --muted: 35 35 40;
+  --muted-foreground: 180 180 190;
+  --border: 40 40 45;
+  --input: 25 25 30;
+  --ring: 139 92 246;
+  --destructive: 239 68 68;
+  --destructive-foreground: 255 255 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 10, 10, 10;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+}
+
+/* Animation for typing indicator */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.delay-300 {
+  animation-delay: 0.3s;
+}
+
+.delay-600 {
+  animation-delay: 0.6s;
+}
